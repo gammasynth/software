@@ -3,10 +3,12 @@
     "crux2D": "0.1.5",
     "Opul": "0.9.15",
     "g_libs": "1.3.2",
-    "gd_app": "1.0.14",
-    "gd_app_ui": "1.0.4",
+    "gd_app": "1.0.15",
+    "gd_app_ui": "1.0.7",
     "Silog": "0.4.12",
     "Silog_Dev": "0.0.2",
     "BrewBolt": "0.12.1",
-    "gd_app_plugin": "0.3.3"
+    "gd_app_plugin": "0.3.3",
+    "Agolith": "0.0.6",
+    "hench": "0.0.1"
 }
